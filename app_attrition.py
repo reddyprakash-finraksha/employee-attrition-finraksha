@@ -67,7 +67,7 @@ COLORS = {
 @st.cache_data
 def load_data():
     try:
-        df = pd.read_csv("WA_Fn-UseC_-HR-Employee-Attrition.csv")
+       df = pd.read_csv("https://raw.githubusercontent.com/reddyprakash-finraksha/employee-attrition-finraksha/main/WA_Fn-UseC_-HR-Employee-Attrition.csv")
     except FileNotFoundError:
         st.error("Dataset not found! Place 'WA_Fn-UseC_-HR-Employee-Attrition.csv' in the project folder.")
         st.stop()
